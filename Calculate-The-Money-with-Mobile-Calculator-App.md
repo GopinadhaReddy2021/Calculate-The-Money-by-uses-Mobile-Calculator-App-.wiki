@@ -7,7 +7,7 @@ The Calculator app can be uses to calculate arithmetic numbers Addition, Subtrac
 
 Unlock your mobile, swipe up the screen to find the Calculator app and tap on it.
 
-
+![Calculator Mobile Image](https://github.com/GopinadhaReddy2021/Calculate-The-Money-by-uses-Mobile-Calculator-App-/blob/main/Mobile%20Calculator%20Image.jpg)
 
 ## To sum up the price of the coffee plus the price of the sandwich follow the below steps
 
