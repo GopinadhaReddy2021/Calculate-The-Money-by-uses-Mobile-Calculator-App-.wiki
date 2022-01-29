@@ -1,5 +1,4 @@
-# Calculate The Money with Mobile Calculator App
-## Introduction
+# Introduction
 
 The Calculator app can be uses to calculate arithmetic numbers Addition, Subtraction, Division, and Multiplication.
 
